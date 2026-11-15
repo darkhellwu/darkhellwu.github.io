@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="飾品地圖的隱私權政策：蒐集哪些資料、用來做什麼、怎麼刪除。">
+<title>隱私權政策｜飾品地圖</title>
+<!-- 這個檔案由 scripts/build-decormap-pages.py 從 docs/release/privacy-policy.md 產生，不要直接改。 -->
+<style>
+  :root {
+    --bg: #f6f8f5;
+    --card: #ffffff;
+    --text: #1f2a24;
+    --muted: #5b6b62;
+    --accent: #2f9e7e;
+    --line: #dfe6e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121815;
+      --card: #1b2420;
+      --text: #e8efea;
+      --muted: #9fb0a6;
+      --accent: #4cc39f;
+      --line: #2c3833;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 16px 48px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px 22px;
+  }
+  .app-name { margin: 0 0 4px; font-size: 15px; color: var(--accent); font-weight: 600; }
+  .app-name a { color: inherit; text-decoration: none; }
+  h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.4; }
+  h2 { margin: 32px 0 10px; font-size: 20px; line-height: 1.4; padding-top: 20px; border-top: 1px solid var(--line); }
+  h3 { margin: 22px 0 6px; font-size: 17px; line-height: 1.5; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  .table { margin: 0 0 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--bg); white-space: nowrap; }
+  /* 手機上一列拆成一張小卡：第一欄當標題，其他欄前面加欄名。 */
+  @media (max-width: 600px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; }
+    td { border: 0; padding: 2px 0; }
+    td:first-child { font-weight: 600; }
+    td[data-label]::before { content: attr(data-label) "："; color: var(--muted); }
+  }
+  footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <p class="app-name"><a href="/decormap/">飾品地圖</a></p>
+    <h1>隱私權政策</h1>
+    <p>最後更新：2026 年 11 月 15 日</p>
+    <p>「飾品地圖」（以下稱「本 App」）是個人開發者做的非官方工具，讓玩家分享在現實地點探測到的飾品，一起建立共享地圖。本 App 跟任何遊戲公司都沒有關係。</p>
+    <h2>我們蒐集哪些資料</h2>
+    <div class="table"><table>
+      <thead><tr><th>資料</th><th>什麼時候蒐集</th><th>用途</th></tr></thead>
+      <tbody>
+        <tr><td>Apple 帳號識別碼</td><td data-label="什麼時候蒐集">你用「透過 Apple 登入」時</td><td data-label="用途">辨識你的帳號、讓你刪除自己的資料。</td></tr>
+        <tr><td>Email</td><td data-label="什麼時候蒐集">你用「透過 Apple 登入」時</td><td data-label="用途">在「帳號」頁面顯示你登入的是哪個帳號。如果你選擇隱藏 Email，我們只會收到 Apple 提供的轉寄地址。我們不寄行銷信。</td></tr>
+        <tr><td>回報時的位置</td><td data-label="什麼時候蒐集">你回報一筆探測結果時</td><td data-label="用途">決定這筆回報屬於地圖上哪個地點。</td></tr>
+        <tr><td>探測到的飾品文字</td><td data-label="什麼時候蒐集">你回報一筆探測結果時</td><td data-label="用途">判斷這個地點會出現哪些飾品。</td></tr>
+        <tr><td>目前位置</td><td data-label="什麼時候蒐集">你打開地圖時</td><td data-label="用途">向伺服器查詢你附近的地點。查詢用的位置不會儲存。</td></tr>
+        <tr><td>查詢紀錄</td><td data-label="什麼時候蒐集">你登入後在地圖上查詢地點時</td><td data-label="用途">防止地圖資料被大量抓走。見下方「查詢紀錄」。</td></tr>
+        <tr><td>正版 App 驗證</td><td data-label="什麼時候蒐集">你登入後查詢地點時</td><td data-label="用途">確認查詢來自 App Store 上的正版 App，防止地圖資料被大量抓走。見下方「正版 App 驗證」。</td></tr>
+        <tr><td>iPhone 機型、iOS 版本、App 版本</td><td data-label="什麼時候蒐集">你登入後查詢地點或回報時</td><td data-label="用途">了解大家用哪些 iPhone 和 iOS 版本，決定 App 要支援到哪些機型和 iOS 版本。見下方「機型和版本」。</td></tr>
+        <tr><td>手機目前的時區</td><td data-label="什麼時候蒐集">你回報一筆探測結果、查詢每日任務和獎勵進度、查詢社群日時</td><td data-label="用途">算出你當地的日期，用來判斷每日任務和社群日。時區本身不會儲存。查詢社群日不需要登入。</td></tr>
+        <tr><td>回報的當地日期</td><td data-label="什麼時候蒐集">你回報一筆探測結果時</td><td data-label="用途">記下這筆回報屬於當地的哪一天。只存日期，跟著回報紀錄一起刪除。</td></tr>
+        <tr><td>邀請碼和邀請紀錄</td><td data-label="什麼時候蒐集">你使用邀請功能、填寫朋友的邀請碼時</td><td data-label="用途">確認邀請關係，讓雙方得到獎勵進度。</td></tr>
+        <tr><td>獎勵紀錄</td><td data-label="什麼時候蒐集">你回報或邀請成功時</td><td data-label="用途">計算獎勵進度和進階權益。</td></tr>
+        <tr><td>開通引導的使用統計</td><td data-label="什麼時候蒐集">你還沒回報第一個地點、使用開通引導或回報失敗時</td><td data-label="用途">了解大家卡在設定的哪一步、最常遇到哪種回報失敗，用來改善引導。</td></tr>
+        <tr><td>問題回饋的內容</td><td data-label="什麼時候蒐集">你在 App 裡送出問題回饋時</td><td data-label="用途">讓開發者看到你遇到的問題或想要的功能，並且回覆你。見下方「問題回饋」。</td></tr>
+      </tbody>
+    </table></div>
+    <p>截圖只在你的 iPhone 上辨識文字，<strong>截圖本身不會上傳</strong>。</p>
+    <p>開通引導的使用統計只有每天的總數，例如「今天有幾台手機看到第 4 步」「今天有幾台手機遇到『這不是探測器畫面』」，不連結你的帳號或裝置，也不包含任何識別碼、位置、截圖或飾品文字。每台手機每個項目最多算一次，回報第一個地點之後就不再記錄。回報失敗只記失敗的種類，不記錯誤訊息。統計先存在手機上，打開 App 時才送出。</p>
+    <h2>查詢紀錄</h2>
+    <p>查詢紀錄記在帳號上，每天記這幾項：查詢了幾次、拿到幾個地點、看過幾個約 1 公里見方的區塊、當天用的 App 版本、有沒有通過正版 App 驗證。為了不重複計算，當天看過哪些區塊會先存著，台灣時間隔天凌晨就刪除，之後只留下數量。每天的紀錄保留 90 天。我們不記錄你的位置、地圖拉到哪裡，或勾了哪些篩選條件。沒有登入時，只計算每天的總次數，不連結任何帳號或裝置。</p>
+    <h2>正版 App 驗證</h2>
+    <p>登入後，App 會請 Apple 確認自己是 App Store 上的正版 App（Apple 的 App Attest 服務），通過之後拿到查詢用的短期憑證。我們的伺服器會存下這次驗證用的金鑰（只有公開的那一半）、Apple 給的驗證證明，以及驗證時登入的帳號。這把金鑰只屬於這支 iPhone 上的這份 App，不包含你的姓名、位置或手機序號。短期憑證過期一天後刪除。</p>
+    <h2>機型和版本</h2>
+    <p>每個帳號只留最後一次使用時的 iPhone 機型（例如「iPhone18,2」這種型號代碼）、iOS 版本、App 版本和使用時間，每次查詢或回報時更新。90 天沒有查詢也沒有回報，這筆紀錄就會刪除。</p>
+    <h2>問題回饋</h2>
+    <p>在 App 的「問題反應與功能許願」送出問題回饋時，會寄出這些內容：</p>
+    <ul>
+      <li>你寫的文字，和你選的一個檔案（例如截圖或螢幕錄影）。</li>
+      <li>你留的聯絡信箱（選填，有留才能回覆你）。</li>
+      <li>App 版本、iOS 版本、iPhone 機型、App 使用的語言。</li>
+      <li>有登入的話，還有你的帳號 ID。帳號 ID 是伺服器用登入憑證查出來的，App 不會另外送出。</li>
+    </ul>
+    <p>照片和影片送出前，App 會先在你的 iPhone 上去掉拍攝地點等位置資料；位置資料去不掉的檔案不會附上。其他種類的檔案照原樣寄出。</p>
+    <p>這些內容由我們的伺服器交給寄信服務 Resend，寄到開發者的 Gmail 信箱 <a href="mailto:decormap.app@gmail.com">decormap.app@gmail.com</a>。我們的伺服器不保存內容。為了限制同一個網路每天最多送 5 則，伺服器只記錄你的 IP 位址經過雜湊處理（無法還原成原本的 IP）後的值，和當天送了幾則；這筆紀錄只在當天使用，之後清掉。Resend 會保存寄出的信（包含內文和附件）30 天，然後刪除。寄到 Gmail 的信由開發者保存，用來回覆和追蹤問題。想刪掉你寄過的問題回饋，請寫信告訴我們。</p>
+    <h2>分享地點</h2>
+    <p>在地點詳細頁按「分享」，App 會寫好一段訊息，後面接一個連結。訊息由你在 iPhone 分享選單裡選的 App 傳出去，不經過我們的伺服器。連結裡只有這個地點在地圖上的方格編號（方格大約 40 公尺見方），沒有你的帳號、你目前的位置或其他資料。收到連結的人可以從方格編號知道這個地點在哪裡，分享前請想想要傳給誰。</p>
+    <p>收到的人有裝本 App 時，點連結會直接打開 App；沒裝的話，會打開下面「網站」說的網頁。</p>
+    <h2>推估地點</h2>
+    <p>地圖上的推估地點，是用 OpenStreetMap 的公開地圖資料推估出來的。這份資料已經包在 App 裡，在你的 iPhone 上直接查詢，你的位置不會因此送到 OpenStreetMap 或我們的伺服器。</p>
+    <h2>地標搜尋</h2>
+    <p>地標搜尋使用 Apple 的地圖服務，由你的 iPhone 直接查詢，不經過本 App 的伺服器：</p>
+    <ul>
+      <li>輸入的文字會送到 Apple 的地圖服務查詢，本 App 不會收到也不會儲存。</li>
+      <li>如果你允許定位，打開地標搜尋時，目前的 GPS 位置會送到 Apple 的地圖服務，查出你所在的國家，讓這個國家的地標排在前面。查到的國家只留在 iPhone 上，關掉搜尋畫面就不再使用。人在台灣以外時，這個位置也會用來設定搜尋範圍。</li>
+      <li>如果你沒有允許定位，本 App 會改用手機的系統地區決定排序，不會送出 GPS 位置。</li>
+    </ul>
+    <h2>網站</h2>
+    <p>這份政策、支援頁和分享地點的網頁都放在 darkhellwu.com，由 GitHub Pages 提供。網頁沒有追蹤碼、分析服務或外部字型，我們不會知道誰看過網頁。GitHub 為了維持服務和安全，可能會記錄連線的 IP 位址，依 GitHub 的隱私權政策處理。</p>
+    <h2>會經手資料的服務</h2>
+    <p>我們不賣你的資料，也不追蹤你在其他 App 或網站的活動。為了讓 App 運作，資料會經過這些服務：</p>
+    <ul>
+      <li><strong>Supabase</strong>：存放帳號、回報和各種紀錄的雲端資料庫，也負責轉交問題回饋。傳輸過程一律使用 HTTPS 加密。</li>
+      <li><strong>Apple</strong>：透過 Apple 登入、正版 App 驗證、地標搜尋。</li>
+      <li><strong>Resend</strong>：寄出問題回饋的信。</li>
+      <li><strong>Google（Gmail）</strong>：開發者收問題回饋的信箱。</li>
+      <li><strong>GitHub</strong>：放網站。</li>
+    </ul>
+    <h2>其他玩家看得到什麼</h2>
+    <p>地圖上只顯示「某個地點會出現哪些飾品」的彙整結果，不顯示是誰回報的，也不顯示個別回報的精確位置。</p>
+    <h2>刪除你的資料</h2>
+    <p>在 App 的「帳號」頁面按「刪除帳號」，會立即刪除你的帳號，和你所有的回報、邀請、獎勵、查詢紀錄、機型和版本紀錄，並撤銷本 App 的「透過 Apple 登入」授權。正版 App 驗證的金鑰會跟你的帳號解除連結。已彙整到地圖上的探測結果不含任何回報者資訊，會保留下來。</p>
+    <p>問題回饋是寄到開發者信箱的信，刪除帳號不會一起刪掉。想刪除的話，請寫信告訴我們。</p>
+    <h2>聯絡我們</h2>
+    <p>對這份政策有任何問題，請寄信到 <a href="mailto:decormap.app@gmail.com">decormap.app@gmail.com</a>。</p>
+  </div>
+
+  <footer>
+    <p><a href="/decormap/">飾品地圖</a>　·　<a href="/decormap/support/">使用說明與支援</a>　·　<a href="/decormap/privacy/">隱私權政策</a></p>
+    <p>個人製作的非官方工具，跟任何遊戲公司都沒有關係。</p>
+  </footer>
+</main>
+</body>
+</html>

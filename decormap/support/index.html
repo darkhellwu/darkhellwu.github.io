@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="飾品地圖的使用說明、常見問題和聯絡方式。">
+<title>使用說明與支援｜飾品地圖</title>
+<!-- 這個檔案由 scripts/build-decormap-pages.py 從 docs/release/support.md 產生，不要直接改。 -->
+<style>
+  :root {
+    --bg: #f6f8f5;
+    --card: #ffffff;
+    --text: #1f2a24;
+    --muted: #5b6b62;
+    --accent: #2f9e7e;
+    --line: #dfe6e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121815;
+      --card: #1b2420;
+      --text: #e8efea;
+      --muted: #9fb0a6;
+      --accent: #4cc39f;
+      --line: #2c3833;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 16px 48px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px 22px;
+  }
+  .app-name { margin: 0 0 4px; font-size: 15px; color: var(--accent); font-weight: 600; }
+  .app-name a { color: inherit; text-decoration: none; }
+  h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.4; }
+  h2 { margin: 32px 0 10px; font-size: 20px; line-height: 1.4; padding-top: 20px; border-top: 1px solid var(--line); }
+  h3 { margin: 22px 0 6px; font-size: 17px; line-height: 1.5; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  .table { margin: 0 0 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--bg); white-space: nowrap; }
+  /* 手機上一列拆成一張小卡：第一欄當標題，其他欄前面加欄名。 */
+  @media (max-width: 600px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; }
+    td { border: 0; padding: 2px 0; }
+    td:first-child { font-weight: 600; }
+    td[data-label]::before { content: attr(data-label) "："; color: var(--muted); }
+  }
+  footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <p class="app-name"><a href="/decormap/">飾品地圖</a></p>
+    <h1>使用說明與支援</h1>
+    <p>「飾品地圖」是玩家一起回報、一起完成的共享地圖：打開就看得到你附近的地點會出現哪些飾品。本 App 是個人做的非官方工具，跟任何遊戲公司都沒有關係。</p>
+    <h2>聯絡我們</h2>
+    <p>有問題、建議或發現錯誤，可以在 App 裡寫給我：點地圖右上角的人像按鈕（帳號），往下滑到「支持飾品地圖」，點「<strong>問題反應與功能許願</strong>」。不用登入也能送出。</p>
+    <ul>
+      <li>可以附一個檔案，例如出問題的畫面截圖或螢幕錄影，10 MB 以內。影片太大時，App 會先幫你壓縮。</li>
+      <li>App 版本、iOS 版本和 iPhone 機型會自動附上，不用另外寫。</li>
+      <li>想收到回覆的話，記得留信箱。</li>
+    </ul>
+    <p>這個功能要 1.3.4 以上的版本。還在用舊版，或是送不出去時，請寄信到 <strong><a href="mailto:decormap.app@gmail.com">decormap.app@gmail.com</a></strong>，寫上手機型號和 iOS 版本，附上發生問題的畫面截圖，會比較快找到原因。</p>
+    <h2>常見問題</h2>
+    <h3>地圖上什麼都沒有？</h3>
+    <ul>
+      <li>請確認已經允許飾品地圖使用位置（設定 › 隱私權與安全性 › 定位服務 › 飾品地圖 › 使用 App 期間）。</li>
+      <li>沒有登入時，只看得到推估地點（灰色虛線框，用 OpenStreetMap 地圖資料推估的）。用 Apple 登入後，才看得到玩家回報的探測結果。</li>
+      <li>探測結果只顯示可看範圍內有人回報過的地點。還沒開通時範圍是 200 公尺，開通後是 1 公里。</li>
+      <li>篩選頁至少要勾一個地點類別，地圖才會顯示地點。</li>
+    </ul>
+    <h3>怎麼開通？</h3>
+    <p>用 Apple 登入，再回報第一個地點，就開通了。開通後可看範圍會從 200 公尺擴大到 1 公里。第一次打開 App 會自動跳出開通引導；之後也可以從地圖左上角的「設定回報捷徑」再打開。</p>
+    <h3>怎麼回報？</h3>
+    <p>照開通引導設定好回報捷徑後，在遊戲的探測器畫面長按動作按鈕（或輕點手機背面兩下），捷徑就會截圖並回報。允許飾品地圖的通知時，回報結果用通知橫幅顯示，幾秒後自動收起；沒有允許通知也照樣會回報，結果改用要按掉的提示框顯示。</p>
+    <p>截圖只在你的 iPhone 上辨識文字，截圖本身不會上傳。</p>
+    <h3>按「安裝捷徑」後，加入捷徑的畫面一直空白？</h3>
+    <p>這是「捷徑」App 偶爾會發生的狀況。從 App 切換器把「捷徑」App 往上滑掉，回到飾品地圖再按一次「安裝捷徑」就會正常。</p>
+    <h3>回報失敗？</h3>
+    <ul>
+      <li>截圖必須是探測器的「附近的地點」那一頁。</li>
+      <li>請確認手機有網路，而且已經用 Apple 登入。</li>
+      <li>如果一直失敗，請用「問題反應與功能許願」把捷徑顯示的錯誤訊息和當時的截圖傳給我。</li>
+    </ul>
+    <h3>地點的探測結果跟我看到的不一樣？</h3>
+    <p>地點的探測結果採多數決：取最近 10 位回報者各自最新的一筆回報來決定。你回報之後，結果會一起算進去；回報的人越多，結果就越準。</p>
+    <h3>怎麼把地點分享給朋友？</h3>
+    <p>在地圖上點一個地點，打開詳細頁，按右上角的「分享」，再選 LINE、Messenger 這類 App 傳出去。訊息裡會寫這個地點看得到的飾品，後面接一個連結。</p>
+    <p>朋友點連結時：</p>
+    <ul>
+      <li>有裝飾品地圖，會直接打開 App，移到這個地點。</li>
+      <li>沒裝的話，會先看到下載頁。裝好之後，回到聊天室再點一次連結。</li>
+    </ul>
+    <p>朋友看到的探測結果，照對方自己的登入狀態和可看範圍決定，不一定跟你看到的一樣。</p>
+    <h3>點了朋友傳來的連結，App 沒有移到那個地點？</h3>
+    <p>要 1.3.4 以上的版本才會直接移到分享的地點，請先到 App Store 更新飾品地圖。</p>
+    <h3>進階權益是什麼？</h3>
+    <p>每累積回報 100 個你自己沒回報過的地點，就能得到 30 天的進階權益。有進階權益時，可以查詢任何地點的飾品，不受可看範圍限制。剩餘天數最多預存 100 天。</p>
+    <h3>怎麼刪除帳號？</h3>
+    <p>在 App 的「帳號」頁面按「刪除帳號」，會立即刪除你的帳號、Email 和所有回報紀錄，並撤銷「透過 Apple 登入」的授權。</p>
+    <h2>隱私權政策</h2>
+    <p><a href="https://darkhellwu.com/decormap/privacy/">https://darkhellwu.com/decormap/privacy/</a></p>
+  </div>
+
+  <footer>
+    <p><a href="/decormap/">飾品地圖</a>　·　<a href="/decormap/support/">使用說明與支援</a>　·　<a href="/decormap/privacy/">隱私權政策</a></p>
+    <p>個人製作的非官方工具，跟任何遊戲公司都沒有關係。</p>
+  </footer>
+</main>
+</body>
+</html>
