@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="散步收集玩家的共享探測地圖。附近哪些地點會出現哪些飾品，打開就知道。">
+<title>飾品地圖</title>
+<style>
+  :root {
+    --bg: #f6f8f5;
+    --card: #ffffff;
+    --text: #1f2a24;
+    --muted: #5b6b62;
+    --accent: #2f9e7e;
+    --accent-text: #ffffff;
+    --line: #dfe6e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121815;
+      --card: #1b2420;
+      --text: #e8efea;
+      --muted: #9fb0a6;
+      --accent: #4cc39f;
+      --accent-text: #0e1612;
+      --line: #2c3833;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7;
+  }
+  main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 40px 16px 48px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px 22px;
+  }
+  h1 { margin: 0 0 4px; font-size: 28px; line-height: 1.3; }
+  .subtitle { margin: 0 0 16px; color: var(--accent); font-weight: 600; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .button {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--accent);
+    color: var(--accent-text);
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .note { margin-top: 12px; color: var(--muted); font-size: 14px; text-align: center; }
+  footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>飾品地圖</h1>
+    <p class="subtitle">散步收集玩家的共享探測地圖</p>
+    <p>附近哪些地點會出現哪些飾品，打開就知道。地圖上的資料是玩家在遊戲裡回報的探測結果，回報的人越多，地圖就越準。</p>
+    <ul>
+      <li>每個方格大約 40 公尺見方，點一下就看得到有哪些地點類別、各會出哪些飾品</li>
+      <li>在篩選頁輸入飾品名稱，就知道它屬於哪個地點類別</li>
+      <li>還沒有人回報的地方，也看得到用 OpenStreetMap 資料推估的地點類別</li>
+    </ul>
+    <a class="button" href="https://apps.apple.com/tw/app/id6823845895">下載飾品地圖</a>
+    <p class="note">免費下載。目前只有 iOS 版，需要 iOS 26 以上的 iPhone。</p>
+  </div>
+
+  <footer>
+    <p>有問題或建議，歡迎私訊臉書粉絲團「飾品地圖」，或寄信到 <a href="mailto:decormap.app@gmail.com">decormap.app@gmail.com</a>。</p>
+    <p>個人製作的非官方工具，跟任何遊戲公司都沒有關係。</p>
+    <p><a href="/">darkhellwu.com</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="用飾品地圖打開這個地點。">
+<title>分享的地點｜飾品地圖</title>
+<style>
+  :root {
+    --bg: #f6f8f5;
+    --card: #ffffff;
+    --text: #1f2a24;
+    --muted: #5b6b62;
+    --accent: #2f9e7e;
+    --accent-text: #ffffff;
+    --line: #dfe6e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121815;
+      --card: #1b2420;
+      --text: #e8efea;
+      --muted: #9fb0a6;
+      --accent: #4cc39f;
+      --accent-text: #0e1612;
+      --line: #2c3833;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7;
+  }
+  main {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 40px 16px 48px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px 22px;
+  }
+  .app-name { margin: 0 0 4px; font-size: 15px; color: var(--accent); font-weight: 600; }
+  h1 { margin: 0 0 12px; font-size: 24px; line-height: 1.4; }
+  p { margin: 0 0 12px; }
+  .button {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .primary { background: var(--accent); color: var(--accent-text); margin-top: 20px; }
+  .secondary { border: 1.5px solid var(--accent); color: var(--accent); }
+  .notes { margin: 20px 0 0; padding: 0 0 0 18px; color: var(--muted); font-size: 14px; }
+  .notes li { margin-bottom: 6px; }
+  footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+  footer a { color: var(--muted); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <p class="app-name">飾品地圖</p>
+
+    <div id="spot" hidden>
+      <h1>朋友分享了一個地點給你</h1>
+      <p>用飾品地圖打開，會直接移到這個地點。</p>
+      <a class="button primary" href="https://apps.apple.com/tw/app/id6823845895">下載飾品地圖</a>
+      <a class="button secondary" id="open-app" href="#">已經安裝？在飾品地圖打開</a>
+      <ul class="notes">
+        <li>要 1.3.4 以上的版本才會直接跳到這個地點，舊版請先到 App Store 更新。</li>
+        <li>剛裝好的話，回到聊天室再點一次這個連結。</li>
+        <li>目前只有 iOS 版，需要 iOS 26 以上的 iPhone。</li>
+      </ul>
+    </div>
+
+    <div id="intro">
+      <h1>散步收集玩家的共享探測地圖</h1>
+      <p>附近哪些地點會出現哪些飾品，打開就知道。地圖上的資料是玩家回報的探測結果，免費下載。</p>
+      <p id="bad-link" hidden>這個連結少了地點的資訊，可以請朋友再傳一次。</p>
+      <a class="button primary" href="https://apps.apple.com/tw/app/id6823845895">下載飾品地圖</a>
+      <ul class="notes">
+        <li>目前只有 iOS 版，需要 iOS 26 以上的 iPhone。</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p><a href="/decormap/">飾品地圖是什麼？</a></p>
+    <p>個人製作的非官方工具，跟任何遊戲公司都沒有關係。</p>
+  </footer>
+</main>
+<script>
+  (function () {
+    // 分享地點的連結：/decormap/spot/?at=<緯度格號>,<經度格號>
+    var at = new URLSearchParams(window.location.search).get("at");
+    var match = at && /^(-?\d{1,9}),(-?\d{1,9})$/.exec(at);
+    if (!match) {
+      if (at !== null) document.getElementById("bad-link").hidden = false;
+      return;
+    }
+    var lat = parseInt(match[1], 10);
+    var lng = parseInt(match[2], 10);
+    document.getElementById("open-app").href =
+      "com.darkhellwu.decormap://spot/?at=" + lat + "," + lng;
+    document.getElementById("intro").hidden = true;
+    document.getElementById("spot").hidden = false;
+  })();
+</script>
+</body>
+</html>

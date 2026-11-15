@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SUYW5SF55B.com.darkhellwu.decormap"],
+        "components": [
+          { "/": "/decormap/spot", "comment": "飾品地圖：分享地點（沒有結尾斜線）" },
+          { "/": "/decormap/spot/*", "comment": "飾品地圖：分享地點" }
+        ]
+      }
+    ]
+  }
+}
