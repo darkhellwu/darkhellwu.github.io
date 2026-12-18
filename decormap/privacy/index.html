@@ -14,6 +14,7 @@
     --text: #1f2a24;
     --muted: #5b6b62;
     --accent: #2f9e7e;
+    --accent-text: #ffffff;
     --line: #dfe6e1;
   }
   @media (prefers-color-scheme: dark) {
@@ -23,6 +24,7 @@
       --text: #e8efea;
       --muted: #9fb0a6;
       --accent: #4cc39f;
+      --accent-text: #0e1612;
       --line: #2c3833;
     }
   }
@@ -51,9 +53,11 @@
   h2 { margin: 32px 0 10px; font-size: 20px; line-height: 1.4; padding-top: 20px; border-top: 1px solid var(--line); }
   h3 { margin: 22px 0 6px; font-size: 17px; line-height: 1.5; }
   p { margin: 0 0 12px; }
-  ul { margin: 0 0 12px; padding-left: 20px; }
+  ul, ol { margin: 0 0 12px; padding-left: 20px; }
+  ol { padding-left: 24px; }
   li { margin-bottom: 6px; }
   a { color: var(--accent); overflow-wrap: anywhere; }
+  .button { display: block; margin: 16px 0; padding: 14px 16px; border-radius: 14px; background: var(--accent); color: var(--accent-text); text-align: center; font-size: 17px; font-weight: 600; text-decoration: none; }
   .table { margin: 0 0 16px; }
   table { border-collapse: collapse; width: 100%; font-size: 15px; }
   th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
@@ -68,7 +72,7 @@
     td[data-label]::before { content: attr(data-label) "："; color: var(--muted); }
   }
   footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
-  footer a { color: var(--muted); }
+  footer a { color: var(--muted); display: inline-block; }
 </style>
 </head>
 <body>
@@ -76,7 +80,7 @@
   <div class="card">
     <p class="app-name"><a href="/decormap/">飾品地圖</a></p>
     <h1>隱私權政策</h1>
-    <p>最後更新：2026 年 12 月 17 日</p>
+    <p>最後更新：2026 年 12 月 18 日</p>
     <p>「飾品地圖」（以下稱「本 App」）是個人開發者做的非官方工具，讓玩家分享在現實地點探測到的飾品，一起建立共享地圖。本 App 跟任何遊戲公司都沒有關係。</p>
     <h2>我們蒐集哪些資料</h2>
     <div class="table"><table>
@@ -143,13 +147,15 @@
     <p>地圖上只顯示「某個地點會出現哪些飾品」的彙整結果，不顯示是誰回報的，也不顯示個別回報的精確位置。</p>
     <h2>刪除你的資料</h2>
     <p>在 App 的「帳號」頁面按「刪除帳號」，會立即刪除你的帳號，和你所有的回報、邀請、獎勵、查詢紀錄、機型和版本紀錄，並撤銷本 App 的「透過 Apple 登入」授權。正版 App 驗證的金鑰會跟你的帳號解除連結。已彙整到地圖上的探測結果不含任何回報者資訊，會保留下來。</p>
+    <p>手機上已經沒有 App 的話，可以寄信申請刪除，做法寫在<a href="/decormap/delete-account/">申請刪除帳號</a>。這樣刪除時，Apple 登入的授權要由你自己到 Apple 帳號的設定取消。</p>
+    <p>為了在資料庫壞掉時能救回來，開發者的電腦上有資料庫備份。刪除帳號之前做的備份還會有你的資料，最多保留 90 天。</p>
     <p>問題回饋是寄到開發者信箱的信，刪除帳號不會一起刪掉。想刪除的話，請寫信告訴我們。</p>
     <h2>聯絡我們</h2>
     <p>對這份政策有任何問題，請寄信到 <a href="mailto:decormap.app@gmail.com">decormap.app@gmail.com</a>。</p>
   </div>
 
   <footer>
-    <p><a href="/decormap/">飾品地圖</a>　·　<a href="/decormap/support/">使用說明與支援</a>　·　<a href="/decormap/privacy/">隱私權政策</a></p>
+    <p><a href="/decormap/">飾品地圖</a>　·　<a href="/decormap/support/">使用說明與支援</a>　·　<a href="/decormap/privacy/">隱私權政策</a>　·　<a href="/decormap/delete-account/">申請刪除帳號</a></p>
     <p>個人製作的非官方工具，跟任何遊戲公司都沒有關係。</p>
   </footer>
 </main>
