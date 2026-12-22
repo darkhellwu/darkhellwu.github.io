@@ -80,14 +80,15 @@
   <div class="card">
     <p class="app-name"><a href="/decormap/">飾品地圖</a></p>
     <h1>隱私權政策</h1>
-    <p>最後更新：2026 年 12 月 18 日</p>
+    <p>最後更新：2026 年 12 月 22 日</p>
     <p>「飾品地圖」（以下稱「本 App」）是個人開發者做的非官方工具，讓玩家分享在現實地點探測到的飾品，一起建立共享地圖。本 App 跟任何遊戲公司都沒有關係。</p>
     <h2>我們蒐集哪些資料</h2>
     <div class="table"><table>
       <thead><tr><th>資料</th><th>什麼時候蒐集</th><th>用途</th></tr></thead>
       <tbody>
-        <tr><td>Apple 帳號識別碼</td><td data-label="什麼時候蒐集">你用「透過 Apple 登入」時</td><td data-label="用途">辨識你的帳號、讓你刪除自己的資料。</td></tr>
-        <tr><td>Email</td><td data-label="什麼時候蒐集">你用「透過 Apple 登入」時</td><td data-label="用途">在「帳號」頁面顯示你登入的是哪個帳號。如果你選擇隱藏 Email，我們只會收到 Apple 提供的轉寄地址。我們不寄行銷信。</td></tr>
+        <tr><td>Apple 或 Google 帳號的識別碼</td><td data-label="什麼時候蒐集">你用 Apple 或 Google 登入時</td><td data-label="用途">辨識你的帳號、讓你刪除自己的資料。</td></tr>
+        <tr><td>Email</td><td data-label="什麼時候蒐集">你用 Apple 或 Google 登入時</td><td data-label="用途">在「帳號」頁面顯示你登入的是哪個帳號。用 Apple 登入時選擇隱藏 Email 的話，我們只會收到 Apple 提供的轉寄地址。我們不寄行銷信。</td></tr>
+        <tr><td>Google 帳號的姓名和大頭照網址</td><td data-label="什麼時候蒐集">你用 Google 登入時</td><td data-label="用途">登入時 Google 會一起提供，跟你的帳號存在一起。App 不會顯示，也不會拿來做別的事。</td></tr>
         <tr><td>回報時的位置</td><td data-label="什麼時候蒐集">你回報一筆探測結果時</td><td data-label="用途">決定這筆回報屬於地圖上哪個地點。</td></tr>
         <tr><td>探測到的飾品文字</td><td data-label="什麼時候蒐集">你回報一筆探測結果時</td><td data-label="用途">判斷這個地點會出現哪些飾品。</td></tr>
         <tr><td>目前位置</td><td data-label="什麼時候蒐集">你打開地圖時</td><td data-label="用途">向伺服器查詢你附近的地點。查詢用的位置不會儲存。</td></tr>
@@ -102,6 +103,7 @@
         <tr><td>問題回饋的內容</td><td data-label="什麼時候蒐集">你在 App 裡送出問題回饋時</td><td data-label="用途">讓開發者看到你遇到的問題或想要的功能，並且回覆你。見下方「問題回饋」。</td></tr>
       </tbody>
     </table></div>
+    <p>Google 登入要 1.4.0 以上的版本。</p>
     <p>截圖只在你的 iPhone 上辨識文字，<strong>截圖本身不會上傳</strong>。</p>
     <p>開通引導的使用統計只有每天的總數，例如「今天有幾台手機看到第 4 步」「今天有幾台手機遇到『這不是探測器畫面』」，不連結你的帳號或裝置，也不包含任何識別碼、位置、截圖或飾品文字。每台手機每個項目最多算一次，回報第一個地點之後就不再記錄。回報失敗只記失敗的種類，不記錯誤訊息。統計先存在手機上，打開 App 時才送出。</p>
     <h2>查詢紀錄</h2>
@@ -140,14 +142,14 @@
       <li><strong>Supabase</strong>：存放帳號、回報和各種紀錄的雲端資料庫，也負責轉交問題回饋。傳輸過程一律使用 HTTPS 加密。</li>
       <li><strong>Apple</strong>：透過 Apple 登入、正版 App 驗證、地標搜尋。</li>
       <li><strong>Resend</strong>：寄出問題回饋的信。</li>
-      <li><strong>Google（Gmail）</strong>：開發者收問題回饋的信箱。</li>
+      <li><strong>Google</strong>：Google 登入，以及開發者收問題回饋的信箱（Gmail）。用 Google 登入時，Google 會收到你的 IP 位址，可能用來推估大略位置、防止詐騙。</li>
       <li><strong>GitHub</strong>：放網站。</li>
     </ul>
     <h2>其他玩家看得到什麼</h2>
     <p>地圖上只顯示「某個地點會出現哪些飾品」的彙整結果，不顯示是誰回報的，也不顯示個別回報的精確位置。</p>
     <h2>刪除你的資料</h2>
-    <p>在 App 的「帳號」頁面按「刪除帳號」，會立即刪除你的帳號，和你所有的回報、邀請、獎勵、查詢紀錄、機型和版本紀錄，並撤銷本 App 的「透過 Apple 登入」授權。正版 App 驗證的金鑰會跟你的帳號解除連結。已彙整到地圖上的探測結果不含任何回報者資訊，會保留下來。</p>
-    <p>手機上已經沒有 App 的話，可以寄信申請刪除，做法寫在<a href="/decormap/delete-account/">申請刪除帳號</a>。這樣刪除時，Apple 登入的授權要由你自己到 Apple 帳號的設定取消。</p>
+    <p>在 App 的「帳號」頁面按「刪除帳號」，會立即刪除你的帳號，和你所有的回報、邀請、獎勵、查詢紀錄、機型和版本紀錄，並撤銷本 App 使用你的 Apple 或 Google 帳號登入的授權。正版 App 驗證的金鑰會跟你的帳號解除連結。已彙整到地圖上的探測結果不含任何回報者資訊，會保留下來。</p>
+    <p>手機上已經沒有 App 的話，可以寄信申請刪除，做法寫在<a href="/decormap/delete-account/">申請刪除帳號</a>。這樣刪除時，Apple 或 Google 登入的授權要由你自己到帳號的設定取消。</p>
     <p>為了在資料庫壞掉時能救回來，開發者的電腦上有資料庫備份。刪除帳號之前做的備份還會有你的資料，最多保留 90 天。</p>
     <p>問題回饋是寄到開發者信箱的信，刪除帳號不會一起刪掉。想刪除的話，請寫信告訴我們。</p>
     <h2>聯絡我們</h2>
