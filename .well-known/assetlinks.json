@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.darkhellwu.decormap",
+      "sha256_cert_fingerprints": [
+        "B9:F0:4C:55:86:BA:15:6B:00:69:66:57:13:46:30:74:90:61:72:B1:8B:2A:F2:4B:2B:58:13:1F:2A:58:94:69",
+        "CE:E3:E0:C8:B7:C9:C8:BD:A5:75:8D:39:B3:5E:22:CF:70:28:08:BD:DB:02:BE:3B:F2:02:16:AF:87:C7:E0:17",
+        "48:FC:49:89:AB:5C:71:ED:A7:B3:AE:DE:DF:CA:83:A1:D1:2E:A6:28:2D:39:A8:47:D1:FA:D5:A3:1A:47:3A:BE"
+      ]
+    }
+  }
+]
